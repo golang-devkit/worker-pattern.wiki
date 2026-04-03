@@ -4,7 +4,7 @@ Welcome to the **worker-pattern** project! This is a research lab exploring the 
 
 ## 📚 Quick Navigation
 
-- **[Getting Started](1--Getting-Started)** — Installation, build, and first run
+- **[Getting Started](1.-Getting-Started)** — Installation, build, and first run
 - **[Architecture Overview](Architecture-Overview)** — Core concepts and design
 - **[Public API Reference](API-Reference)** — Complete function documentation
 - **[Configuration Guide](Configuration)** — Option struct and customization
